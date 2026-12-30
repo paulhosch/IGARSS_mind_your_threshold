@@ -1,0 +1,11 @@
+pipeline/ follows the inputs, scaling and U-Net set-up of the Kuro Siwo benchmark
+(github.com/Orion-AI-Lab/KuroSiwo), which is distributed under the MIT License:
+
+  Copyright (c) 2024 Orion Lab
+  (full licence text: https://github.com/Orion-AI-Lab/KuroSiwo/blob/main/LICENSE)
+
+FloodViT and its weights are not included. pipeline/train_networks.py loads them from that repository.
+
+data/histograms/ and data/fig1_tile/ are derived from the Kuro Siwo dataset (Bountos et al. 2024, "Kuro Siwo: 33 billion
+m2 under the water", NeurIPS Datasets and Benchmarks), released under CC BY. The images were turned into model scores and
+counted per flood. The tile in data/fig1_tile/ holds the VV image after the flood, rescaled to 8 bits, and the mask.

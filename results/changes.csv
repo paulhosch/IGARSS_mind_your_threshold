@@ -1,0 +1,41 @@
+used_in,comparison,model,outcome,change,lower,upper
+Table I,"training prevalence 8.4 to 30.2 %, threshold 0.5",unet,recall,0.112816,0.090502,0.135642
+Table I,"training prevalence 8.4 to 30.2 %, threshold 0.5",unet,specificity,-0.022201,-0.039005,-0.009813
+Table I,"training prevalence 8.4 to 30.2 %, re-tuned",unet,recall,-0.002273,-0.009631,0.006737
+Table I,"training prevalence 8.4 to 30.2 %, re-tuned",unet,specificity,-0.002856,-0.012533,0.000325
+Table I,"validation prevalence 8.4 to 30.2 %, F1",unet,recall,0.099752,0.081205,0.124139
+Table I,"validation prevalence 8.4 to 30.2 %, F1",unet,specificity,-0.036377,-0.051445,-0.023316
+Table I,tuning metric F1 to J at 10 %,unet,recall,0.109153,0.090261,0.134710
+Table I,tuning metric F1 to J at 10 %,unet,specificity,-0.051399,-0.070953,-0.037002
+Table I,"training prevalence 8.4 to 30.2 %, threshold 0.5",floodvit,recall,0.129157,0.098797,0.165568
+Table I,"training prevalence 8.4 to 30.2 %, threshold 0.5",floodvit,specificity,-0.015649,-0.023096,-0.009889
+Table I,"training prevalence 8.4 to 30.2 %, re-tuned",floodvit,recall,0.003836,-0.002372,0.015365
+Table I,"training prevalence 8.4 to 30.2 %, re-tuned",floodvit,specificity,-0.001216,-0.002925,0.000102
+Table I,"validation prevalence 8.4 to 30.2 %, F1",floodvit,recall,0.080087,0.068770,0.098807
+Table I,"validation prevalence 8.4 to 30.2 %, F1",floodvit,specificity,-0.027590,-0.039159,-0.021130
+Table I,tuning metric F1 to J at 10 %,floodvit,recall,0.090495,0.077176,0.116414
+Table I,tuning metric F1 to J at 10 %,floodvit,specificity,-0.043449,-0.061978,-0.035555
+Table I,"training prevalence 8.4 to 30.2 %, threshold 0.5",rf,recall,0.137813,0.107951,0.178554
+Table I,"training prevalence 8.4 to 30.2 %, threshold 0.5",rf,specificity,-0.006556,-0.009425,-0.003864
+Table I,"training prevalence 8.4 to 30.2 %, re-tuned",rf,recall,-0.000729,-0.004417,0.008567
+Table I,"training prevalence 8.4 to 30.2 %, re-tuned",rf,specificity,0.000375,-0.001747,0.001482
+Table I,"validation prevalence 8.4 to 30.2 %, F1",rf,recall,0.092915,0.073882,0.114235
+Table I,"validation prevalence 8.4 to 30.2 %, F1",rf,specificity,-0.031074,-0.041590,-0.023522
+Table I,tuning metric F1 to J at 10 %,rf,recall,0.103242,0.086134,0.125248
+Table I,tuning metric F1 to J at 10 %,rf,specificity,-0.047118,-0.060991,-0.039364
+Section IV-A,"training prevalence 5 to 43 %, re-tuned",unet,recall,0.003141,-0.008182,0.024214
+Section IV-A,"training prevalence 5 to 43 %, re-tuned",unet,specificity,-0.008387,-0.030771,0.002383
+Section IV-A,"training prevalence 5 to 43 %, re-tuned",floodvit,recall,0.006753,-0.002818,0.025764
+Section IV-A,"training prevalence 5 to 43 %, re-tuned",floodvit,specificity,-0.000756,-0.003493,0.001346
+Section IV-A,"training prevalence 5 to 43 %, re-tuned",rf,recall,0.018431,0.007230,0.025929
+Section IV-A,"training prevalence 5 to 43 %, re-tuned",rf,specificity,-0.002053,-0.003447,0.001276
+Section IV-D,"training tiles under 2 % flood dropped, re-tuned",unet,recall,0.008363,-0.007873,0.039703
+Section IV-D,"training tiles under 2 % flood dropped, re-tuned",unet,specificity,0.005376,-0.001975,0.018138
+Section IV-D,"training tiles under 2 % flood dropped, re-tuned",floodvit,recall,-0.006909,-0.030423,0.035586
+Section IV-D,"training tiles under 2 % flood dropped, re-tuned",floodvit,specificity,-0.000139,-0.006558,0.006618
+Section IV-D,"training tiles under 2 % flood dropped, re-tuned",rf,recall,-0.000914,-0.030439,0.020632
+Section IV-D,"training tiles under 2 % flood dropped, re-tuned",rf,specificity,-0.005351,-0.009720,-0.000874
+Section IV-D,"validation tiles under 2 % flood dropped, F1",unet,recall,0.050882,0.021098,0.068005
+Section IV-D,"validation tiles under 2 % flood dropped, F1",unet,specificity,-0.008092,-0.012344,-0.003176
+Section IV-D,"same rise in validation prevalence alone, F1",unet,recall,0.118750,0.078247,0.148832
+Section IV-D,"same rise in validation prevalence alone, F1",unet,specificity,-0.019447,-0.028209,-0.011060
