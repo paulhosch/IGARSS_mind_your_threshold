@@ -34,9 +34,9 @@ BIN_AT_HALF = N_BINS // 2
 RESAMPLES = 2000
 
 
-def bin_to_score(b):
-    """Lower edge of a score bin, in log odds."""
-    return b / N_BINS * 2 * SCORE_LIMIT - SCORE_LIMIT
+def bin_to_threshold(b):
+    """Lower edge of a score bin, as a probability."""
+    return 1 / (1 + np.exp(SCORE_LIMIT - b / N_BINS * 2 * SCORE_LIMIT))
 
 
 def share_above(hist):
@@ -76,10 +76,10 @@ class Run:
         return metric_curve(metric, self.recall[tiles], self.false_alarms[tiles], prevalence)
 
     def at_bins(self, weights, bins):
-        """Mean threshold (log odds), recall and specificity when flood i of seed k uses bins[k][i]."""
+        """Mean threshold, recall and specificity when flood i of seed k uses bins[k][i]."""
         i, rows = np.arange(self.n), []
         for k, b in enumerate(bins):
-            rows.append((weights @ bin_to_score(b), weights @ self.recall["all"][k][i, b],
+            rows.append((weights @ bin_to_threshold(b), weights @ self.recall["all"][k][i, b],
                          weights @ (1 - self.false_alarms["all"][k][i, b])))
         return np.mean(rows, 0) / weights.sum()
 
@@ -116,9 +116,9 @@ def operating_points(run_of):
     rows = []
 
     def add(varied, training, validation, rule, point):
-        score, recall, specificity = point
+        threshold, recall, specificity = point
         rows.append(dict(varied=varied, training_prevalence=training, validation_prevalence=validation, rule=rule,
-                         threshold=1 / (1 + np.exp(-score)), recall=recall, specificity=specificity))
+                         threshold=threshold, recall=recall, specificity=specificity))
 
     for name, prevalence in TRAINING.items():
         run = run_of["unet", name]

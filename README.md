@@ -1,11 +1,11 @@
 # Mind Your Threshold: code, data and literature table
 
 Code, score histograms and literature table behind the IGARSS 2027 paper
-"Mind Your Threshold: How Tuning Metric and Prevalence Shape Your Flood Map".
+"Mind Your Threshold: How Training and Validation Prevalence Together Shape Your Flood Maps".
 
-A flood model gives every pixel a score, and a threshold turns the scores into a map. The paper tests how three choices
-change the map: the prevalence (share of flooded pixels) of the training data, the prevalence of the validation data on
-which the threshold is tuned, and the tuning metric.
+Machine learning models for flood mapping give every pixel a flood probability, and a threshold turns the probabilities
+into a map. The paper tests how three choices change the map: the prevalence (share of flooded pixels) of the training
+data, the prevalence of the validation data on which the threshold is tuned, and the tuning metric.
 
 ## Reproduce the results (no GPU, no raw data)
 
@@ -21,8 +21,7 @@ python figures.py     # figures/fig1.pdf, fig2.pdf, table1.tex (needs LaTeX)
 | `results/changes.csv` | changes in recall and specificity with 95 % intervals | Table I, Sections IV-A and IV-D |
 | `results/auc.csv` | area under the ROC curve at each training prevalence | Section IV-A |
 
-Prevalences are in percent. `threshold` is the mean of the selected thresholds over seeds and floods, averaged as log
-odds and shown as a probability.
+Prevalences are in percent. `threshold` is the mean of the selected thresholds over seeds and floods.
 
 ## Data
 
