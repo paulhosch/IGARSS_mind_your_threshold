@@ -12,7 +12,7 @@ data, the prevalence of the validation data on which the threshold is tuned, and
 ```bash
 pip install numpy pandas matplotlib
 python analysis.py    # results/*.csv, about 10 seconds
-python figures.py     # figures/fig1.pdf, fig2.pdf, table1.tex (needs LaTeX)
+python figures.py     # figures/fig1.pdf, fig2.pdf, table1.tex (needs the font Liberation Serif)
 ```
 
 | file | content | used in |
